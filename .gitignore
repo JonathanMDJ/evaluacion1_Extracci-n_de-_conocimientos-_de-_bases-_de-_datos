@@ -1,0 +1,32 @@
+# Entorno virtual
+venv_rent4you/
+venv/
+env/
+.env
+
+# Jupyter Notebooks temporales
+.ipynb_checkpoints/
+Untitled*.ipynb
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Archivos temporales
+*.log
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos temporales de Windows
+desktop.ini
